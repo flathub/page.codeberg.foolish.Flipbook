@@ -39,8 +39,8 @@
                 {
                     "type": "git",
                     "url": "https://codeberg.org/foolish/Flipbook.git",
-                    "tag" : "0.8.1" , 
-                    "commit": "22a301bd6fe9f56dbabab0b9b7b68e5bd6a205d0"
+                    "tag" : "0.9" , 
+                    "commit": "03d32848655b8ada625c77ad90b40d4a3a208d74"
                 }
             ]
         }
